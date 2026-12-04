@@ -1,7 +1,7 @@
 #http
 services:
   app:
-    image: ghcr.io/mahn-ke/slides-by-vincent:latest@sha256:3a7d18a97de56410a53b2bdbbe62af3955f0a7219000ed5983b4b9ff6c3f46b3
+    image: ghcr.io/mahn-ke/slides-by-vincent:latest@sha256:b445419dcd1baa051650d5b32675ca5a5c245e7905bc2c4e242ca3af611549ad
     restart: on-failure:5
     environment:
       - PORT=3000
